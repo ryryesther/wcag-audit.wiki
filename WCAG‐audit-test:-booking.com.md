@@ -1,5 +1,13 @@
 Welcome to the wcag-audit wiki!
 
+Ik heb de website Booking.com uitgekozen voor deze opdracht omdat ik minimaal ongeveer 4 keer per week op deze website aan het kijken ben naar nieuwe deals, aangezien ik zo een fan ben van dit bedrijf leek het mij leuk om te kijken hoe goed hun website gebouwd is. Aangezien het een vrij groot bedrijf is zou je denken dat de website goed in elkaar zit maar dat is niet altijd het geval, dit zijn mijn bevindingen over de website.
+
+
+<img width="1275" alt="Scherm­afbeelding 2024-10-16 om 01 07 46" src="https://github.com/user-attachments/assets/497c3221-1c06-4613-b1d9-b0effce96d99">
+
+
+
+
 # Lighthouse test
 
 <img width="852" alt="Scherm­afbeelding 2024-10-14 om 11 59 26" src="https://github.com/user-attachments/assets/af23a42a-7644-44de-88d1-f7ebf3c6751c">
