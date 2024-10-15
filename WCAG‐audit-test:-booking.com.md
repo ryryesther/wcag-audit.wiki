@@ -46,3 +46,61 @@ De best practices score is 74, wat aangeeft dat er enkele verbeterpunten zijn op
 - **Vermijd verouderde of onveilige technologieën**: Gebruik altijd de nieuwste en veiligste methoden om je website te bouwen.
 
 Door deze verbeteringen door te voeren, kun je de prestaties en gebruiksvriendelijkheid van je website flink verbeteren.
+
+# Handmatigheids test
+
+<img width="869" alt="Scherm­afbeelding 2024-10-14 om 12 00 37" src="https://github.com/user-attachments/assets/0994eb70-8cc8-4432-a1a6-9a08a0f7e69f">
+
+
+### Toegankelijkheid van Booking.com
+
+**Algemene Beoordeling:**
+Booking.com heeft een goede toegankelijkheidsscore van **88** volgens de Lighthouse-test. Dit geeft aan dat de website relatief goed is ingericht voor gebruikers met verschillende toegankelijkheidsbehoeften. De testen zijn uitgevoerd met behulp van tools zoals Lighthouse, en er zijn handmatige beoordelingen gedaan om aanvullende inzichten te verkrijgen.
+
+#### Bevindingen van de Lighthouse-toegankelijkheidstest:
+
+1. **Navigatie en structuur:**
+   - De navigatie op de website is over het algemeen eenvoudig, met duidelijke menu's en knoppen. 
+   - Het gebruik van koppen is goed georganiseerd, waardoor gebruikers gemakkelijk door secties kunnen navigeren.
+   - Sommige knoppen zijn echter onbenoemd, wat betekent dat ze geen beschrijvende tekst hebben. Dit kan verwarrend zijn voor gebruikers van schermlezers.
+
+2. **Formulieren:**
+   - Invoervelden voor zoekopdrachten en boekingen zijn toegankelijk en worden goed herkend door schermlezers.
+   - De datumpickers en selectievakken functioneren goed, maar de interface kan verwarrend zijn voor gebruikers zonder visuele aanwijzingen.
+
+3. **Contrast en leesbaarheid:**
+   - De website heeft een goed kleurcontrast tussen tekst en achtergrond, wat essentieel is voor slechtzienden. 
+   - De tekstgrootte is voldoende, maar sommige gebruikers kunnen de voorkeur geven aan grotere lettertypen of meer ruimte tussen tekstregels voor betere leesbaarheid.
+
+4. **Sneltoetsen en toetsenbordbediening:**
+   - Booking.com kan worden genavigeerd met een toetsenbord, wat belangrijk is voor gebruikers die geen muis kunnen gebruiken.
+   - Er zijn echter enkele interactieve elementen waar extra aandacht aan besteed moet worden om de toegankelijkheid te verbeteren.
+
+5. **Overbodige informatie:**
+   - Soms kan de hoeveelheid informatie die op een pagina wordt weergegeven overweldigend zijn voor gebruikers van schermlezers, waardoor het moeilijker wordt om relevante details te vinden. 
+   - Het is belangrijk om informatie logisch te groeperen en te structureren.
+
+#### Handmatige Testresultaten met VoiceOver:
+
+1. **Schermlezerfunctionaliteit:**
+   - VoiceOver kan de meeste secties van de website goed lezen, maar er zijn momenten waarop het onbenoemde knoppen vermeldt, wat de navigatie bemoeilijkt.
+   - Gebruikers moeten mogelijk meer tijd besteden aan het ontdekken van wat bepaalde knoppen doen zonder visuele aanwijzingen.
+
+2. **Formulieren en invoer:**
+   - Gebruikers kunnen gemakkelijk door de formulieren navigeren, maar de complexiteit van sommige elementen kan frustrerend zijn.
+   - Het is aan te raden om visuele en gesproken instructies toe te voegen om gebruikers te helpen bij het invullen van formulieren.
+
+3. **Gebruikservaring:**
+   - De website is over het algemeen gebruiksvriendelijk voor mensen die VoiceOver gebruiken, maar enkele verbeteringen kunnen de ervaring aanzienlijk verbeteren.
+   - Het organiseren van inhoud in duidelijk afgebakende secties kan de navigatie vergemakkelijken.
+
+### Verbeterpunten voor Toegankelijkheid:
+
+- **Duidelijke etiketten:** Zorg ervoor dat alle knoppen en interactieve elementen duidelijke, beschrijvende labels hebben.
+- **Verbeterde structuur:** Organiseer inhoud zo dat deze gemakkelijk te volgen is voor gebruikers van schermlezers en mensen met andere toegankelijkheidsbehoeften.
+- **Visuele ondersteuning:** Voeg visuele aanwijzingen toe om gebruikers te helpen bij het navigeren en invullen van formulieren, vooral voor complexe elementen.
+- **Aandacht voor informatie-overload:** Beperk de hoeveelheid informatie die tegelijk wordt weergegeven, zodat gebruikers zich kunnen concentreren op wat belangrijk is.
+
+Door deze verbeteringen door te voeren, kan Booking.com een nog toegankelijkere en gebruiksvriendelijkere ervaring bieden voor alle gebruikers, ongeacht hun vaardigheden.
+
+Laat het me weten als je nog meer aanpassingen of aanvullingen wilt!
