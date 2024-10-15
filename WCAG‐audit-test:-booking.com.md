@@ -2,6 +2,8 @@ Welcome to the wcag-audit wiki!
 
 # Lighthouse test
 
+<img width="852" alt="Scherm­afbeelding 2024-10-14 om 11 59 26" src="https://github.com/user-attachments/assets/af23a42a-7644-44de-88d1-f7ebf3c6751c">
+
 
 ## Gedetailleerde performance metrics:
 
