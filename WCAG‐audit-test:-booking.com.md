@@ -15,22 +15,34 @@ Ik heb de website Booking.com uitgekozen voor deze opdracht omdat ik minimaal on
 
 ## Gedetailleerde performance metrics:
 
-### First Contentful Paint (FCP): 1.3s
-Dit is de tijd die nodig is voordat de eerste visuele inhoud zichtbaar is. Hoewel 1.3 seconden acceptabel is, valt dit in de oranje categorie, wat aangeeft dat er ruimte is voor optimalisatie.
+Hier is een eenvoudige en gedetailleerde uitleg van de **bevindingen (resultaten)** van je Lighthouse-test:
 
-### Largest Contentful Paint (LCP): 3.7s
-Dit meet de tijd die nodig is om het grootste zichtbare element te laden. Met 3.7 seconden valt dit in de rode categorie, wat betekent dat de website te traag is in het tonen van belangrijke inhoud. Mogelijke oplossingen kunnen zijn:
-Verminderen van de bestandsgrootte van grote afbeeldingen of video's.
-Lazy-loading voor afbeeldingen toepassen.
+### Prestatiescore: 71
+De prestatiescore van je website is 71, wat betekent dat de website redelijk goed presteert, maar er zijn enkele verbeterpunten om de snelheid en soepelheid te optimaliseren.
 
-### Total Blocking Time (TBT): 100ms
-Deze meet de hoeveelheid tijd dat de hoofddraad wordt geblokkeerd. 100ms is een goede score en valt in de groene categorie. Dit betekent dat er weinig belemmering is bij de laadtijd van de website.
+#### Belangrijkste prestatiescores:
+1. **First Contentful Paint (1,3 s)**: Dit is de tijd die het duurt voordat de eerste inhoud zichtbaar wordt op het scherm. Een tijd van 1,3 seconden is redelijk goed, maar kan nog sneller. Hoe sneller de gebruiker iets ziet, hoe beter de ervaring.
 
-### Speed Index: 2.3s
-Dit geeft aan hoe snel de inhoud van de pagina zichtbaar wordt. Een index van 2.3 seconden valt in de rode categorie. Het verminderen van zware scripts en het optimaliseren van bronnen kan helpen om de snelheid te verbeteren.
-Cumulative Layout Shift (CLS): 0.045
-Deze meet of de pagina verschuift tijdens het laden, wat kan zorgen voor een slechte gebruikerservaring. Met een score van 0.045, wat zeer laag is, scoort de website goed en valt dit in de groene categorie. Dit betekent dat er weinig onverwachte lay-outverschuivingen zijn tijdens het laden.
+2. **Largest Contentful Paint (3,7 s)**: Dit is de tijd die het duurt voordat het grootste deel van de inhoud zichtbaar wordt. Met 3,7 seconden duurt dit langer dan het ideale maximum van 2,5 seconden. Dit kan gebruikers het gevoel geven dat de site traag is. Je kunt dit verbeteren door grote afbeeldingen te optimaliseren of onnodige elementen uit te stellen.
 
-### Verbeteringsmogelijkheden:
-Largest Contentful Paint (LCP): Dit is de belangrijkste metric die aandacht nodig heeft. Optimalisaties zoals het verkleinen van grote bestanden, het versnellen van serverreactietijden of het gebruik van CDN kunnen de laadtijd van het grootste element op de pagina verbeteren.
-Speed Index: Kan worden verbeterd door afbeeldingen en scripts beter te comprimeren en te optimaliseren, en door kritieke CSS en JavaScript op te splitsen of te vertragen.
+3. **Total Blocking Time (100 ms)**: Dit is de tijd dat de website reageert op gebruikersinvoer, zoals klikken. 100 milliseconden is snel en goed, wat betekent dat de website weinig tijd verspilt aan het verwerken van taken die de interactie blokkeren.
+
+4. **Cumulative Layout Shift (0,045)**: Dit meet of de inhoud van de pagina verschuift terwijl deze wordt geladen. Een waarde van 0,045 is uitstekend, want gebruikers willen niet dat knoppen en inhoud plotseling verschuiven terwijl ze iets proberen te klikken.
+
+5. **Speed Index (2,3 s)**: Dit laat zien hoe snel de inhoud zichtbaar wordt voor de gebruiker. Met een score van 2,3 seconden zit je in het rode gebied, wat betekent dat er ruimte is voor verbetering. Dit kan worden verbeterd door de pagina efficiënter te maken, zoals het verminderen van grote bestanden of ongebruikte scripts.
+
+#### Algemene verbeterpunten voor prestaties:
+- **Optimaliseer afbeeldingen**: Comprimeer en verklein afbeeldingen zodat ze sneller laden.
+- **Gebruik efficiëntere code**: Minimaliseer JavaScript en CSS-bestanden en verwijder ongebruikte code.
+- **Lazy Loading**: Laad afbeeldingen en video's pas als de gebruiker er naartoe scrolt (lazy loading).
+- **Caching**: Gebruik browsercaching om ervoor te zorgen dat terugkerende bezoekers de site sneller laden.
+
+### SEO-score: 100
+Dit betekent dat je website zeer goed is geoptimaliseerd voor zoekmachines zoals Google. Dit helpt om de website beter vindbaar te maken.
+
+### Best Practices: 74
+De best practices score is 74, wat aangeeft dat er enkele verbeterpunten zijn op het gebied van veiligheid en prestaties. Hier zijn een paar tips:
+- **Gebruik veilige verbindingen**: Zorg ervoor dat je website altijd HTTPS gebruikt om de veiligheid te garanderen.
+- **Vermijd verouderde of onveilige technologieën**: Gebruik altijd de nieuwste en veiligste methoden om je website te bouwen.
+
+Door deze verbeteringen door te voeren, kun je de prestaties en gebruiksvriendelijkheid van je website flink verbeteren.
