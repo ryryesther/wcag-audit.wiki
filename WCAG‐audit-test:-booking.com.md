@@ -96,7 +96,7 @@ Booking.com heeft een goede toegankelijkheidsscore van **88** volgens de Lightho
 
 ### Verbeterpunten voor Toegankelijkheid:
 
-- **Duidelijke etiketten:** Zorg ervoor dat alle knoppen en interactieve elementen duidelijke, beschrijvende labels hebben.
+- **Duidelijke benamingen:** Zorg ervoor dat alle knoppen en interactieve elementen duidelijke, beschrijvende labels hebben.
 - **Verbeterde structuur:** Organiseer inhoud zo dat deze gemakkelijk te volgen is voor gebruikers van schermlezers en mensen met andere toegankelijkheidsbehoeften.
 - **Visuele ondersteuning:** Voeg visuele aanwijzingen toe om gebruikers te helpen bij het navigeren en invullen van formulieren, vooral voor complexe elementen.
 - **Aandacht voor informatie-overload:** Beperk de hoeveelheid informatie die tegelijk wordt weergegeven, zodat gebruikers zich kunnen concentreren op wat belangrijk is.
