@@ -32,7 +32,7 @@ De prestatiescore van je website is 71, wat betekent dat de website redelijk goe
 5. **Speed Index (2,3 s)**: Dit laat zien hoe snel de inhoud zichtbaar wordt voor de gebruiker. Met een score van 2,3 seconden zit je in het rode gebied, wat betekent dat er ruimte is voor verbetering. Dit kan worden verbeterd door de pagina efficiënter te maken, zoals het verminderen van grote bestanden of ongebruikte scripts.
 
 #### Algemene verbeterpunten voor prestaties:
-- **Optimaliseer afbeeldingen**: Comprimeer en verklein afbeeldingen zodat ze sneller laden.
+- **Optimaliseer afbeeldingen**:verklein afbeeldingen zodat ze sneller laden.
 - **Gebruik efficiëntere code**: Minimaliseer JavaScript en CSS-bestanden en verwijder ongebruikte code.
 - **Lazy Loading**: Laad afbeeldingen en video's pas als de gebruiker er naartoe scrolt (lazy loading).
 - **Caching**: Gebruik browsercaching om ervoor te zorgen dat terugkerende bezoekers de site sneller laden.
