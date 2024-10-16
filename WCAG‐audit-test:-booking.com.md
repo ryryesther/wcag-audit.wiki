@@ -19,7 +19,7 @@ Ik heb de website Booking.com uitgekozen voor deze opdracht omdat ik minimaal on
 
 Hier is een eenvoudige en gedetailleerde uitleg van de **bevindingen (resultaten)** van je Lighthouse-test:
 
-### Prestatiescore: 71
+### Performance: 71
 De prestatiescore van je website is 71, wat betekent dat de website redelijk goed presteert, maar er zijn enkele verbeterpunten om de snelheid en soepelheid te optimaliseren.
 
 #### Belangrijkste prestatiescores:
