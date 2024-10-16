@@ -10,6 +10,8 @@ Ik heb de website Booking.com uitgekozen voor deze opdracht omdat ik minimaal on
 
 # Lighthouse test
 
+<img width="864" alt="Scherm­afbeelding 2024-10-14 om 11 59 17" src="https://github.com/user-attachments/assets/61e19fc2-7c19-4637-9e6f-6b72d3fb1fe3">
+
 <img width="852" alt="Scherm­afbeelding 2024-10-14 om 11 59 26" src="https://github.com/user-attachments/assets/af23a42a-7644-44de-88d1-f7ebf3c6751c">
 
 
