@@ -20,7 +20,7 @@ Ik heb de website Booking.com uitgekozen voor deze opdracht omdat ik minimaal on
 Hier is een eenvoudige en gedetailleerde uitleg van de **bevindingen (resultaten)** van je Lighthouse-test:
 
 ### Performance: 71
-De prestatiescore van je website is 71, wat betekent dat de website redelijk goed presteert, maar er zijn enkele verbeterpunten om de snelheid en soepelheid te optimaliseren.
+De performancescore van je website is 71, wat betekent dat de website redelijk goed presteert, maar er zijn enkele verbeterpunten om de snelheid en soepelheid te optimaliseren.
 
 #### Belangrijkste prestatiescores:
 1. **First Contentful Paint (1,3 s)**: Dit is de tijd die het duurt voordat de eerste inhoud zichtbaar wordt op het scherm. Een tijd van 1,3 seconden is redelijk goed, maar kan nog sneller. Hoe sneller de gebruiker iets ziet, hoe beter de ervaring.
